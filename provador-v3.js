@@ -504,7 +504,7 @@ window.__plFetchProva = async function (url, fd, repete500) {
 
         if (!window.phosphorIconsLoaded) {
             const ph = document.createElement('script');
-            ph.src = 'https://unpkg.com/@phosphor-icons/web';
+            ph.src = 'https://unpkg.com/@phosphor-icons/web@2.1.2';
             document.head.appendChild(ph);
             window.phosphorIconsLoaded = true;
             LOG.info('Phosphor Icons carregado');
